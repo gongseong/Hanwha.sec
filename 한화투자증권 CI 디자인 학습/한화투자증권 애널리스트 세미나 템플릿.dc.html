@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; }
+    .hw-body, .hw-body * { font-family: 'Noto Sans KR', sans-serif; box-sizing: border-box; }
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+<section data-label="표지" data-speaker-notes="세미나 표지. 제목/부제/일자를 교체하세요." style="position:relative; width:100%; height:100%; background:#F37321; overflow:hidden;" class="hw-body">
+  <div style="position:absolute; right:-140px; bottom:-160px; width:640px; height:640px;">
+    <div style="position:absolute; width:420px; height:420px; border:14px solid rgba(255,255,255,0.22); border-radius:50%; left:60px; top:60px;"></div>
+    <div style="position:absolute; width:420px; height:420px; border:14px solid rgba(255,255,255,0.32); border-radius:50%; left:180px; top:140px;"></div>
+    <div style="position:absolute; width:420px; height:420px; border:14px solid rgba(255,255,255,0.45); border-radius:50%; left:120px; top:220px;"></div>
+  </div>
+  <img src="./assets/hanwha-logo-transparent.png" alt="Hanwha" style="position:absolute; top:52px; right:64px; height:36px; filter:brightness(0) invert(1);" />
+  <div style="position:absolute; left:96px; top:300px; color:#fff; font-size:22px; font-weight:500; opacity:0.9;">지점 화상세미나</div>
+  <div style="position:absolute; left:96px; top:400px; color:#fff; font-size:56px; font-weight:900; line-height:1.25; max-width:1500px;">변동성과 착시 현상</div>
+  <div style="position:absolute; left:96px; top:520px; color:#fff; font-size:24px; font-weight:500; opacity:0.9;">부제목을 입력하세요</div>
+  <div style="position:absolute; left:96px; bottom:64px; display:flex; gap:40px; color:#fff; font-size:18px; font-weight:500; opacity:0.9;">
+    <span>WM지원팀</span>
+    <span>Date. 2026.08.06</span>
+  </div>
+</section>
+
+<section data-label="간지" data-speaker-notes="파트 구분 간지. 번호와 소제목을 교체하세요." style="position:relative; width:100%; height:100%; background:#fff; overflow:hidden;" class="hw-body">
+  <div style="position:absolute; top:0; left:0; width:100%; height:10px; background:#F37321;"></div>
+  <div style="position:absolute; left:96px; top:400px; color:#F37321; font-size:120px; font-weight:900; line-height:1;">01</div>
+  <div style="position:absolute; left:96px; top:560px; color:#111; font-size:44px; font-weight:700;">파트 제목을 입력하세요</div>
+  <img src="./assets/hanwha-logo-transparent.png" alt="Hanwha" style="position:absolute; right:64px; bottom:56px; height:38px;" />
+  <div style="position:absolute; right:64px; bottom:24px; color:#bbb; font-size:16px; font-weight:500;">02</div>
+</section>
+
+<section data-label="본문 - 차트 2개" data-speaker-notes="차트 2개형 본문 슬라이드. 좌우에 차트를 넣고 헤드라인/본문을 교체하세요." style="position:relative; width:100%; height:100%; background:#fff; overflow:hidden; padding:0;" class="hw-body">
+  <img src="./assets/hanwha-logo-transparent.png" alt="Hanwha" style="position:absolute; right:64px; top:44px; height:38px;" />
+  <div style="position:absolute; left:96px; top:52px; width:1600px; font-size:32px; font-weight:700; color:#111;">
+    <span style="color:#F37321;">[국내 증시 동향]</span> 헤드라인을 입력하세요
+  </div>
+  <div style="position:absolute; left:96px; top:112px; width:1728px; height:2px; background:#F37321;"></div>
+  <div style="position:absolute; left:96px; top:140px; width:1728px; display:flex; flex-direction:column; gap:8px; font-size:20px; line-height:1.5; color:#3a3a3a;">
+    <div style="display:flex; gap:10px;"><span style="color:#F37321;">•</span><span>본문 설명 텍스트를 입력하세요. 배경, 원인, 시사점 순으로 간단히 정리합니다.</span></div>
+    <div style="display:flex; gap:10px;"><span style="color:#F37321;">•</span><span>두 번째 줄 설명입니다.</span></div>
+    <div style="display:flex; gap:10px;"><span style="color:#F37321;">•</span><span>세 번째 줄 설명입니다.</span></div>
+  </div>
+
+  <div style="position:absolute; left:96px; top:420px; width:832px; height:44px; background:rgba(251,181,132,0.35); border:1px solid rgba(251,181,132,0.6); display:flex; align-items:center; justify-content:center;">
+    <span style="color:#353968; font-size:16px; font-weight:700;">차트 1 제목</span>
+  </div>
+  <div style="position:absolute; left:96px; top:472px; width:832px; height:460px; border:1px solid #c7c9cc;">
+    <image-slot id="chart2-left" shape="rect" placeholder="차트 이미지" fit="contain"></image-slot>
+  </div>
+  <div style="position:absolute; left:96px; top:944px; width:832px; font-size:14px; color:#8a8a8a;">자료: Bloomberg, 한화투자증권 WM지원팀</div>
+
+  <div style="position:absolute; left:992px; top:420px; width:832px; height:44px; background:rgba(251,181,132,0.35); border:1px solid rgba(251,181,132,0.6); display:flex; align-items:center; justify-content:center;">
+    <span style="color:#353968; font-size:16px; font-weight:700;">차트 2 제목</span>
+  </div>
+  <div style="position:absolute; left:992px; top:472px; width:832px; height:460px; border:1px solid #c7c9cc;">
+    <image-slot id="chart2-right" shape="rect" placeholder="차트 이미지" fit="contain"></image-slot>
+  </div>
+  <div style="position:absolute; left:992px; top:944px; width:832px; font-size:14px; color:#8a8a8a;">자료: Bloomberg, 한화투자증권 WM지원팀</div>
+  <div style="position:absolute; right:64px; bottom:40px; color:#9a9a9a; font-size:16px; font-weight:500;">03</div>
+</section>
+
+<section data-label="본문 - 차트 3개" data-speaker-notes="차트 3개형 본문 슬라이드. 관련 지표 3개를 동일 비중으로 나란히 비교할 때 사용하세요." style="position:relative; width:100%; height:100%; background:#fff; overflow:hidden;" class="hw-body">
+  <img src="./assets/hanwha-logo-transparent.png" alt="Hanwha" style="position:absolute; right:64px; top:44px; height:38px;" />
+  <div style="position:absolute; left:96px; top:52px; width:1600px; font-size:32px; font-weight:700; color:#111;">
+    <span style="color:#F37321;">[변동성]</span> 헤드라인을 입력하세요
+  </div>
+  <div style="position:absolute; left:96px; top:112px; width:1728px; height:2px; background:#F37321;"></div>
+  <div style="position:absolute; left:96px; top:140px; width:1728px; display:flex; flex-direction:column; gap:8px; font-size:20px; line-height:1.5; color:#3a3a3a;">
+    <div style="display:flex; gap:10px;"><span style="color:#F37321;">•</span><span>본문 설명 텍스트를 입력하세요. 세 지표를 함께 비교할 때 사용합니다.</span></div>
+    <div style="display:flex; gap:10px;"><span style="color:#F37321;">•</span><span>두 번째 줄 설명입니다.</span></div>
+  </div>
+
+  <div style="position:absolute; left:96px; top:420px; width:544px; height:44px; background:rgba(251,181,132,0.35); border:1px solid rgba(251,181,132,0.6); display:flex; align-items:center; justify-content:center;">
+    <span style="color:#353968; font-size:16px; font-weight:700;">차트 1 제목</span>
+  </div>
+  <div style="position:absolute; left:96px; top:472px; width:544px; height:460px; border:1px solid #c7c9cc;">
+    <image-slot id="chart3-a" shape="rect" placeholder="차트 이미지" fit="contain"></image-slot>
+  </div>
+  <div style="position:absolute; left:96px; top:944px; width:544px; font-size:14px; color:#8a8a8a;">자료: Bloomberg, 한화투자증권 WM지원팀</div>
+
+  <div style="position:absolute; left:688px; top:420px; width:544px; height:44px; background:rgba(251,181,132,0.35); border:1px solid rgba(251,181,132,0.6); display:flex; align-items:center; justify-content:center;">
+    <span style="color:#353968; font-size:16px; font-weight:700;">차트 2 제목</span>
+  </div>
+  <div style="position:absolute; left:688px; top:472px; width:544px; height:460px; border:1px solid #c7c9cc;">
+    <image-slot id="chart3-b" shape="rect" placeholder="차트 이미지" fit="contain"></image-slot>
+  </div>
+  <div style="position:absolute; left:688px; top:944px; width:544px; font-size:14px; color:#8a8a8a;">자료: Bloomberg, 한화투자증권 WM지원팀</div>
+
+  <div style="position:absolute; left:1280px; top:420px; width:544px; height:44px; background:rgba(251,181,132,0.35); border:1px solid rgba(251,181,132,0.6); display:flex; align-items:center; justify-content:center;">
+    <span style="color:#353968; font-size:16px; font-weight:700;">차트 3 제목</span>
+  </div>
+  <div style="position:absolute; left:1280px; top:472px; width:544px; height:460px; border:1px solid #c7c9cc;">
+    <image-slot id="chart3-c" shape="rect" placeholder="차트 이미지" fit="contain"></image-slot>
+  </div>
+  <div style="position:absolute; left:1280px; top:944px; width:544px; font-size:14px; color:#8a8a8a;">자료: Bloomberg, 한화투자증권 WM지원팀</div>
+  <div style="position:absolute; right:64px; bottom:40px; color:#9a9a9a; font-size:16px; font-weight:500;">04</div>
+</section>
+
+<section data-label="본문 - 차트 1개" data-speaker-notes="차트 1개형 본문 슬라이드. 하단에 큰 차트 1개를 넣고 헤드라인/본문을 교체하세요." style="position:relative; width:100%; height:100%; background:#fff; overflow:hidden;" class="hw-body">
+  <img src="./assets/hanwha-logo-transparent.png" alt="Hanwha" style="position:absolute; right:64px; top:44px; height:38px;" />
+  <div style="position:absolute; left:96px; top:52px; width:1600px; font-size:32px; font-weight:700; color:#111;">
+    <span style="color:#F37321;">[착시효과]</span> 헤드라인을 입력하세요
+  </div>
+  <div style="position:absolute; left:96px; top:112px; width:1728px; height:2px; background:#F37321;"></div>
+  <div style="position:absolute; left:96px; top:140px; width:1728px; display:flex; flex-direction:column; gap:8px; font-size:20px; line-height:1.5; color:#3a3a3a;">
+    <div style="display:flex; gap:10px;"><span style="color:#F37321;">•</span><span>본문 설명 텍스트를 입력하세요. 배경, 원인, 시사점 순으로 간단히 정리합니다.</span></div>
+    <div style="display:flex; gap:10px;"><span style="color:#F37321;">•</span><span>두 번째 줄 설명입니다.</span></div>
+  </div>
+
+  <div style="position:absolute; left:96px; top:420px; width:1728px; height:44px; background:rgba(251,181,132,0.35); border:1px solid rgba(251,181,132,0.6); display:flex; align-items:center; justify-content:center;">
+    <span style="color:#353968; font-size:16px; font-weight:700;">차트 제목</span>
+  </div>
+  <div style="position:absolute; left:96px; top:472px; width:1728px; height:460px; border:1px solid #c7c9cc;">
+    <image-slot id="chart1-full" shape="rect" placeholder="차트 이미지" fit="contain"></image-slot>
+  </div>
+  <div style="position:absolute; left:96px; top:944px; width:1728px; font-size:14px; color:#8a8a8a;">자료: Bloomberg, 한화투자증권 WM지원팀</div>
+  <div style="position:absolute; right:64px; bottom:40px; color:#9a9a9a; font-size:16px; font-weight:500;">05</div>
+</section>
+
+<section data-label="정리" data-speaker-notes="마무리 정리 슬라이드. 불릿 포인트로 핵심 요약." style="position:relative; width:100%; height:100%; background:#fff; overflow:hidden;" class="hw-body">
+  <img src="./assets/hanwha-logo-transparent.png" alt="Hanwha" style="position:absolute; right:64px; top:44px; height:38px;" />
+  <div style="position:absolute; left:96px; top:52px; width:1600px; font-size:32px; font-weight:700; color:#111;">
+    <span style="color:#F37321;">[정리]</span> 핵심 요약을 입력하세요
+  </div>
+  <div style="position:absolute; left:96px; top:220px; width:1728px; display:flex; flex-direction:column; gap:28px; font-size:22px; line-height:1.6; color:#222;">
+    <div style="display:flex; gap:16px;"><span style="color:#F37321; font-weight:900;">01</span><span>첫 번째 핵심 요약 문장을 입력하세요.</span></div>
+    <div style="display:flex; gap:16px;"><span style="color:#F37321; font-weight:900;">02</span><span>두 번째 핵심 요약 문장을 입력하세요.</span></div>
+    <div style="display:flex; gap:16px;"><span style="color:#F37321; font-weight:900;">03</span><span>세 번째 핵심 요약 문장을 입력하세요.</span></div>
+  </div>
+  <div style="position:absolute; right:64px; bottom:40px; color:#9a9a9a; font-size:16px; font-weight:500;">06</div>
+</section>
+
+</x-import>
+
+</x-dc>
+</body>
+</html>
